@@ -1,0 +1,14 @@
+light A [0.012897558537180828 +/- 4.64e-19]
+light B [0.010131382904716031 +/- 2.65e-19]
+mass A [0.39021368034543426 +/- 8.47e-19]
+r [0.20392407806100796 +/- 1.05e-18]
+omega squared [111.68008190859775 +/- 4.32e-15]
+scaled momentum [0.57618452679905962 +/- 2.12e-18]
+minor 1 [0.17931972297251505 +/- 9.90e-19]
+minor 2 [0.0010690810429897416 +/- 3.08e-20]
+minor 3 [3.0830844835356227e-8 +/- 4.24e-25]
+PASS: tilt, disjoint segments, physical angular speed, all fractions > 0.01013, positive definite
+rejected collinear : disjoint rays
+rejected sign of mass ratio : tip odds
+rejected inflated threshold : tip fraction
+rejected wrong body split : Hessian minor 1

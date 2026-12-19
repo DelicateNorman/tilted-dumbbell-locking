@@ -1,0 +1,8 @@
+trace coefficient 2*(-H + r**2)/(H + r**2)
+mass penalty -(a*p + b*p - b)**2/(p*(p - 1))
+Simpson slack (a**2 - 4*a*b + 5*b**2)/8
+single-pair angular identities: 0 0
+distance equality 0
+squared radii lower bound at eta=1/4 1
+geometry 0 rational stress cases 9902
+geometry 1 rational stress cases 2835
